@@ -1,4 +1,6 @@
 // Template Method
+
+// Simple Bubble Sort implementation using the Template Method pattern
 public abstract class Sort {
     public void sort(Object[] array) {
         for (int i = 0; i < array.length - 1; i++) {
