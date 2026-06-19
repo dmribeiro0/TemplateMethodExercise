@@ -1,6 +1,4 @@
-import java.util.Comparator;
-
-public class CompareSize implements Comparator {
+public class SortBySize extends Sort {
     public int compare(Object o1, Object o2)  {
         String s1 = (String) o1;
         String s2 = (String) o2;
