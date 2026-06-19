@@ -7,5 +7,11 @@ public class Main {
         System.out.println(Arrays.toString(names));
         Arrays.sort(names);
         System.out.println(Arrays.toString(names));
+
+        Arrays.sort(names, new CompareLastLetter());
+        System.out.println(Arrays.toString(names));
+
+        Arrays.sort(names, new CompareSize());
+        System.out.println(Arrays.toString(names));
     }
 }
